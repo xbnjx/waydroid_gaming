@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waydroid-gaming"
+version = "1.0"
+description = "Windowed gaming launcher, keymapper, and ARM translator manager for Waydroid"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Benjamin Duarte" }]
+dependencies = [
+    "PySide6>=6.6.0",
+]
+
+[project.scripts]
+waydroid-gaming = "waydroid_gaming.app:main"
+
+[tool.setuptools.packages.find]
+include = ["waydroid_gaming*"]
+
+[tool.setuptools.package-data]
+waydroid_gaming = [
+    "ui/qml/*.qml",
+    "ui/assets/*.png",
+    "assets/bin/*",
+    "assets/blank_cursor/blank/index.theme",
+    "assets/blank_cursor/blank/cursors/*",
+    "assets/translators/*.zip",
+    "assets/translators/*.json",
+    "assets/waydroid_debs/*.deb",
+    "keymapper/third_party/*",
+]

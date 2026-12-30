@@ -1,0 +1,30 @@
+{
+  "libndk": {
+    "11": {
+      "filename": "libndk-android11.zip",
+      "md5": "c9572672d1045594448068079b34c350",
+      "url": "https://github.com/supremegamers/vendor_google_proprietary_ndk_translation-prebuilt/archive/9324a8914b649b885dad6f2bfd14a67e5d1520bf.zip",
+      "root_prefix": "vendor_google_proprietary_ndk_translation-prebuilt-9324a8914b649b885dad6f2bfd14a67e5d1520bf/prebuilts"
+    },
+    "13": {
+      "filename": "libndk-android13.zip",
+      "md5": "0b2207c490fcb400aa5c87fcf0d52d38",
+      "url": "https://github.com/supremegamers/vendor_google_proprietary_ndk_translation-prebuilt/archive/68734c52556d3d7a6db34c603dd9276915c29f2f.zip",
+      "root_prefix": "vendor_google_proprietary_ndk_translation-prebuilt-68734c52556d3d7a6db34c603dd9276915c29f2f/prebuilts"
+    }
+  },
+  "libhoudini": {
+    "11": {
+      "filename": "libhoudini-android11.zip",
+      "md5": "fbff756612b4144797fbc99eadcb6653",
+      "url": "https://github.com/supremegamers/vendor_intel_proprietary_houdini/archive/81f2a51ef539a35aead396ab7fce2adf89f46e88.zip",
+      "root_prefix": "vendor_intel_proprietary_houdini-81f2a51ef539a35aead396ab7fce2adf89f46e88/prebuilts"
+    },
+    "13": {
+      "filename": "libhoudini-android13.zip",
+      "md5": "37fe0899f1e4da7f9a724cca1c1ab1ea",
+      "url": "https://github.com/supremegamers/vendor_intel_proprietary_houdini/archive/2f8f088671182e17e67321e098e8411a3972a628.zip",
+      "root_prefix": "vendor_intel_proprietary_houdini-2f8f088671182e17e67321e098e8411a3972a628/prebuilts"
+    }
+  }
+}

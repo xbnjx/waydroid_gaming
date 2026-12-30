@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Waydroid Gaming
+Comment=Windowed Android Gaming Launcher, Keymapper & ARM Translator Manager
+Exec=waydroid-gaming
+Icon=waydroid-gaming
+Terminal=false
+Categories=Game;Utility;Emulator;
+StartupNotify=true

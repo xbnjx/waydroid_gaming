@@ -1,0 +1,10 @@
+# Python runtime dependencies (installable via pip or distro packages)
+PySide6>=6.6.0
+
+# Required system / distro packages (automatically declared in .deb and .rpm, and bundled in AppImage):
+#   - weston (nested Wayland compositor via x11-backend + kiosk-shell)
+#   - waydroid (Android container runtime; offline Debian/Ubuntu .debs are bundled in assets/waydroid_debs/)
+#   - lzip (used by waydroid init / image extraction)
+#   - polkit (pkexec + /etc/polkit-1/rules.d/50-waydroid-gaming.rules for single-prompt privilege setup)
+#   - libX11, libXcomposite, libXdamage, libXfixes, libXext, libGL / libGLX (zero-copy GLX viewport)
+#   - pciutils (lspci GPU detection), adb (already bundled at waydroid_gaming/assets/bin/adb)
